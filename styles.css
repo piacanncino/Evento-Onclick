@@ -1,0 +1,76 @@
+.header{
+    background-color: #818181;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1{
+    font-size: 24px;
+    color: #000000;
+    margin: 0;
+}
+#iniciar-sesion{
+    background-color: hsl(194, 96%, 53%);
+    color: white;
+    padding: 10px 20px;
+    border: 2px solid #000000;
+    border-radius: 0px;
+    box-shadow: #000000 0px 0px 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+main {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.lista-mascotas {
+    flex: 3;
+}
+
+.tarjeta {
+    background-color: white;
+    border: 1px solid #000;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+.tarjeta h2 {
+    margin: 0;
+}
+
+.tarjeta em {
+    color: gray;
+}
+
+.tarjeta button {
+    background-color: #f5f5dc;
+    border: 1px solid #ccc;
+    padding: 4px 8px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.panel-lateral {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #000;
+    padding: 10px;
+}
+
+.panel-lateral button {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
